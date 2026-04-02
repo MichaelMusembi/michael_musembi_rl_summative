@@ -95,6 +95,11 @@ parity_ratio, appointment_due
 ## Installation
 
 ```bash
+git clone https://github.com/MichaelMusembi/michael_musembi_rl_summative.git
+cd michael_musembi_rl_summative
+```
+
+```bash
 pip install -r requirements.txt
 ```
 
@@ -240,6 +245,5 @@ plots/random_policy_demo.png
 
 ## Author
 
-Michael Malami  
+Michael Musa Musembi 
 African Leadership University - Software Engineering (2027)  
-Co-Founder, Olukhanaa Event Ticketing Platform
